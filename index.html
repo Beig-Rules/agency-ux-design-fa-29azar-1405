@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>استودیو نور | طراحی UX/UI</title>
+  <style>
+    :root{--bg:#fff;--text:#111;--muted:#666;--accent:#000;--border:#e5e5e5;--card:#fafafa}
+    [data-theme=dark]{--bg:#0a0a0a;--text:#f5f5f5;--muted:#a0a0a0;--accent:#fff;--border:#222;--card:#141414}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:"Vazirmatn",system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+    header{padding:1.5rem 2rem;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--border);position:sticky;top:0;background:var(--bg)}
+    .logo{font-weight:700}
+    .theme-toggle{background:none;border:1px solid var(--border);padding:.4rem .8rem;border-radius:6px;cursor:pointer;color:var(--text)}
+    .hero{max-width:900px;margin:5rem auto;padding:0 2rem;text-align:center}
+    .hero h1{font-size:clamp(2.2rem,6vw,3.6rem);font-weight:800;margin-bottom:1rem}
+    .hero p{font-size:1.15rem;color:var(--muted);margin-bottom:2rem}
+    .btn{display:inline-block;background:var(--accent);color:var(--bg);padding:.8rem 2rem;border-radius:8px;text-decoration:none;font-weight:600}
+    section{max-width:900px;margin:0 auto 4rem;padding:0 2rem}
+    .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.25rem}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1.5rem}
+    .process{display:flex;gap:1rem;flex-wrap:wrap;justify-content:center}
+    .step{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1.25rem;text-align:center;min-width:180px}
+    footer{text-align:center;padding:2rem;color:var(--muted);border-top:1px solid var(--border)}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">استودیو نور</div>
+    <button class="theme-toggle" onclick="toggleTheme()">تم</button>
+  </header>
+  <section class="hero">
+    <h1>طراحی تجربه کاربری که فروش می‌کند</h1>
+    <p>ما به کسب‌وکارهای ایرانی کمک می‌کنیم وب‌سایت و اپلیکیشن‌هایی ساده، زیبا و اثربخش ساخت کنند.</p>
+    <a href="#contact" class="btn">درخواست مشاوره رایگان</a>
+  </section>
+  <section>
+    <h2>خدمات</h2>
+    <div class="services">
+      <div class="card"><h3>طراحی UX</h3><p>تحقیق کاربر، وایرفریم و پروتوتایپ.</p></div>
+      <div class="card"><h3>طراحی UI</h3><p>واجه تمیز، سیستم دیزاین و مکموننت.</p></div>
+      <div class="card"><h3>هویت بصری</h3><p>لوگو، رنگ و زبان برند.</p></div>
+      <div class="card"><h3>پیاده‌سازی</h3><p>تحویل طراحی به کد واقعی.</p></div>
+    </div>
+  </section>
+  <section>
+    <h2>فرآیند کار</h2>
+    <div class="process">
+      <div class="step"><strong>۱</strong><p>کشف نیاز</p></div>
+      <div class="step"><strong>۲</strong><p>ایده و وایرفریم</p></div>
+      <div class="step"><strong>۳</strong><p>طراحی و پروتوتایپ</p></div>
+      <div class="step"><strong>۴</strong><p>تحویل و پشتیبانی</p></div>
+    </div>
+  </section>
+  <section id="contact">
+    <h2>تماس</h2>
+    <p>ایمیل: hello@noor.studio | تلگرام: @noorstudio</p>
+  </section>
+  <footer>© 1405 استودیو نور — One-Page Studio</footer>
+  <script>
+    function toggleTheme(){const h=document.documentElement;h.setAttribute('data-theme',h.getAttribute('data-theme')==='dark'?'light':'dark')}
+    if(window.matchMedia('(prefers-color-scheme:dark)').matches)document.documentElement.setAttribute('data-theme','dark');
+  </script>
+</body>
+</html>
